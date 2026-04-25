@@ -1,0 +1,12 @@
+Java Basics
+1.what is java?
+a:Java is a high level, object-oriented programming language
+2.What are oops concepts in java?
+a:1.Abstraction
+  2.Encapsulation
+  3.polymorphism
+  4.Inheritance
+3.what are java editions?
+a:1.Java SE
+  2.Java EE
+   3.Java ME
